@@ -1,4 +1,4 @@
-# WiFo
+# Tiny-WiFo
 H. Zhang, S. Gao, X. Cheng. “Tiny-WiFo: A Lightweight Wireless Foundation Model for Channel Prediction via Multi-Component Adaptive Knowledge Distillation. ” IEEE Wireless Communications Letters, 2026. 
 <br>
 
